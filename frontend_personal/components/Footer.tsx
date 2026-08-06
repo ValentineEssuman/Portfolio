@@ -1,9 +1,9 @@
 import { Github, Linkedin, Mail } from "lucide-react"
 
 const links = [
-  { icon: Github, href: "https://github.com", label: "GitHub" },
-  { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-  { icon: Mail, href: "mailto:you@example.com", label: "Email" },
+  { icon: Github, href: "https://github.com/ValentineEssuman", label: "GitHub" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/justicevessuman", label: "LinkedIn" },
+  { icon: Mail, href: "mailto:jusvaless@gmail.com", label: "Email" },
 ]
 
 export default function Footer() {
@@ -13,7 +13,7 @@ export default function Footer() {
     <footer className="border-t border-border">
       <div className="container mx-auto flex flex-col items-center justify-between gap-4 px-5 py-8 sm:flex-row sm:px-6">
         <p className="text-xs text-muted-foreground">
-          {`\u00A9 ${year} Your Name. Built with Next.js & Django.`}
+          {`\u00A9 ${year} Justice Valentine Essuman. Built with Next.js & Django.`}
         </p>
         <div className="flex items-center gap-5">
           {links.map((l) => (

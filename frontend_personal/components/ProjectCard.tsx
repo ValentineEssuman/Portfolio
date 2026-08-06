@@ -1,23 +1,16 @@
 import Image from "next/image"
-
-interface Project {
-  id: number
-  title: string
-  image: string
-  published: boolean
-  tags?: string[]
-}
+import type { ResearchProject } from "@/lib/data"
 
 interface ProjectCardProps {
-  project: Project
+  project: ResearchProject
 }
 
 export default function ProjectCard({ project }: ProjectCardProps) {
-  return (
-    <div className="group relative overflow-hidden rounded-lg border border-border bg-card transition-all duration-300 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 active:scale-[0.98]">
+  const body = (
+    <>
       <div className="relative aspect-[4/3] w-full overflow-hidden">
         <Image
-          src={project.image || "/placeholder.svg"}
+          src={project.image || "/images/project-placeholder.svg"}
           alt={project.title}
           width={400}
           height={300}
@@ -25,7 +18,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         />
         <div className="absolute inset-0 bg-background/40 transition-opacity duration-300 group-hover:bg-background/20" />
         {project.published && (
-          <span className="absolute right-2.5 top-2.5 rounded-full bg-primary px-2.5 py-0.5 text-xs font-semibold text-primary-foreground">
+          <span className="absolute right-3 top-3 rounded-sm border border-primary/40 bg-background/70 px-2 py-1 font-mono text-[10px] uppercase tracking-wider text-primary backdrop-blur-sm">
             Published
           </span>
         )}
@@ -34,19 +27,25 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         <h3 className="text-pretty text-sm font-medium leading-snug text-card-foreground">
           {project.title}
         </h3>
-        {project.tags && (
-          <div className="mt-2.5 flex flex-wrap gap-1.5 sm:mt-3 sm:gap-2">
-            {project.tags.map((tag) => (
-              <span
-                key={tag}
-                className="rounded-full border border-border px-2 py-0.5 text-[10px] text-muted-foreground sm:text-[11px]"
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
+        {project.tags && project.tags.length > 0 && (
+          <p className="mt-2.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground sm:mt-3">
+            {project.tags.join(" / ")}
+          </p>
         )}
       </div>
-    </div>
+    </>
   )
+
+  const className =
+    "group relative block overflow-hidden rounded-lg border border-border bg-card transition-all duration-300 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 active:scale-[0.98]"
+
+  if (project.link) {
+    return (
+      <a href={project.link} target="_blank" rel="noopener noreferrer" className={className}>
+        {body}
+      </a>
+    )
+  }
+
+  return <div className={className}>{body}</div>
 }

@@ -1,49 +1,24 @@
 import Link from "next/link"
-
-interface Update {
-  id: number
-  date: string
-  description: string
-  category: string
-}
-
-const updates: Update[] = [
-  {
-    id: 1,
-    date: "August 2022",
-    description:
-      "Designed and taught Artificial Intelligence summer course at Brown University",
-    category: "Career",
-  },
-  {
-    id: 2,
-    date: "August 2021",
-    description:
-      "Started CS Ph.D at Brown University advised by Prof. George Konidaris (The Intelligent Robot Lab)",
-    category: "Career",
-  },
-  {
-    id: 3,
-    date: "August 2020",
-    description: "Joined Nokwary as Principal Machine Learning Engineer",
-    category: "Career",
-  },
-]
+import { updates } from "@/lib/data"
 
 export default function RecentUpdatesSection() {
   return (
-    <section id="updates" className="py-12 sm:py-16">
+    <section id="updates" className="py-12 sm:py-16 scroll-mt-20">
       <div className="container mx-auto px-5 sm:px-6">
         <div className="border-t border-border pt-8 sm:pt-10">
-          <div className="flex items-center justify-between mb-8 sm:mb-10">
-            <h2 className="text-base font-semibold text-foreground sm:text-lg">
-              Recent Updates
-            </h2>
+          <div className="mb-8 flex items-end justify-between sm:mb-10">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-widest text-primary">Timeline</p>
+              <h2 className="mt-1 text-xl font-semibold tracking-tight text-foreground sm:text-2xl">
+                Recent Updates
+              </h2>
+            </div>
             <Link
               href="/updates"
-              className="text-sm text-primary transition-colors hover:text-primary/80"
+              className="group inline-flex items-center gap-1.5 text-sm text-primary transition-colors hover:text-primary/80"
             >
-              {"more updates >"}
+              More updates
+              <span className="transition-transform group-hover:translate-x-0.5">→</span>
             </Link>
           </div>
 
@@ -59,7 +34,8 @@ export default function RecentUpdatesSection() {
                     <span className="font-mono text-xs text-muted-foreground">
                       {update.date}
                     </span>
-                    <span className="inline-block rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-[10px] font-medium text-primary">
+                    <span className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                      <span className="h-1 w-1 rounded-full bg-primary" />
                       {update.category}
                     </span>
                   </div>
@@ -73,11 +49,12 @@ export default function RecentUpdatesSection() {
                   <div className="font-mono text-sm text-muted-foreground sm:col-span-2">
                     {update.date}
                   </div>
-                  <div className="text-sm leading-relaxed text-foreground sm:col-span-8">
+                  <div className="text-sm leading-relaxed text-foreground sm:col-span-7">
                     {update.description}
                   </div>
-                  <div className="sm:col-span-2 sm:text-right">
-                    <span className="inline-block rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-[11px] font-medium text-primary">
+                  <div className="sm:col-span-3 sm:text-right">
+                    <span className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                      <span className="h-1 w-1 rounded-full bg-primary" />
                       {update.category}
                     </span>
                   </div>

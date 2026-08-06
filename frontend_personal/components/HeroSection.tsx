@@ -2,7 +2,7 @@ import { Github, Library, Linkedin, Mail, Youtube } from "lucide-react"
 import AnimatedBackground from "./AnimatedBackground"
 
 const socials = [
-  { icon: Github, href: "https://github.com", label: "GitHub" },
+  { icon: Github, href: "https://github.com/ValentineEssuman", label: "GitHub" },
   { icon: Library, href: "https://huggingface.co/ValentineEssuman", label: "Hugging Face" },
   { icon: Linkedin, href: "https://www.linkedin.com/in/justicevessuman", label: "LinkedIn" },
   { icon: Youtube, href: "https://www.youtube.com/@justicevessuman", label: "YouTube" },
@@ -12,7 +12,7 @@ const socials = [
 
 export default function HeroSection() {
   return (
-    <section id="about" className="relative min-h-[90vh] overflow-hidden py-16 sm:py-20 lg:py-28">
+    <section id="about" className="relative min-h-[90vh] overflow-hidden py-16 scroll-mt-20 sm:py-20 lg:py-28">
       {/* Animated particle canvas */}
       <AnimatedBackground />
 
@@ -29,7 +29,7 @@ export default function HeroSection() {
           {/* Left column -- sticky side nav + socials */}
           <div className="flex flex-col gap-6 sm:gap-8 lg:sticky lg:top-28 lg:w-64 lg:shrink-0">
             <div>
-              <h1 className="text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              <h1 className="text-balance text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
                 Justice Valentine Essuman
               </h1>
               <p className="mt-2 text-base font-medium text-primary">

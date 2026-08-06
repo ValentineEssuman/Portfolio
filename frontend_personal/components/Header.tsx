@@ -43,7 +43,7 @@ export default function Header() {
         {/* Logo / Name */}
         <Link href="/" className="flex items-center gap-3">
           <span className="flex h-9 w-9 items-center justify-center rounded-md bg-primary font-mono text-sm font-bold text-primary-foreground">
-            YN
+            JE
           </span>
           <span className="hidden text-sm font-medium text-foreground sm:inline">
             Justice Valentine Essuman
