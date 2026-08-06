@@ -87,10 +87,10 @@ export const softwareProjects: SoftwareProject[] = [
 export const updates: UpdateEntry[] = [
   {
     id: 1,
-    date: "August 2026",
+    date: "August 2022",
     description:
-      "Started CS Ph.D at Brown University advised by Prof. George Konidaris (The Intelligent Robot Lab)",
-    category: "Brown University",
+      "Started ECE Ph.D at Virginia Tech advised by Prof. Leonard Smith and Dr. Hamed Kaveh",
+    category: "Virginia Tech",
   },
   {
     id: 2,
