@@ -70,7 +70,7 @@ export const softwareProjects: SoftwareProject[] = [
   {
     id: 1,
     title: "Building Management System for Smart Building",
-    link: "https://drive.google.com/file/d/14a0WwaYRhhtFOGO9ZI4zj7DwXnJX7R_W/view?usp=drive_link",
+    link: "https://drive.google.com/file/d/1r6r48gDM_BT2uRLsJpwyb0Hcwg67tFqh/view?usp=drive_link",
     image: "/images/industrial_automation.jpg",
     published: false,
     tags: ["Industrial IoT", "SCADA", "Automation"],
@@ -78,7 +78,7 @@ export const softwareProjects: SoftwareProject[] = [
   {
     id: 2,
     title: "Electric Vehicle Charging Infrastructure with IoT Based Three-way Automatic Switch",
-    link: "https://drive.google.com/file/d/14a0WwaYRhhtFOGO9ZI4zj7DwXnJX7R_W/view?usp=drive_link",
+    link: "https://drive.google.com/file/d/1Hn57nSImJTxoKwfzp4x4N-kVvih4wyje/view?usp=drive_link",
     image: "/images/charged-africa.png",
     tags: ["Computer Vision", "IoT"],
   }
