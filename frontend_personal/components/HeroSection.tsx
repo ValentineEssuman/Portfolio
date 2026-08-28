@@ -33,7 +33,7 @@ export default function HeroSection() {
                 Justice Valentine Essuman
               </h1>
               <p className="mt-2 text-base font-medium text-primary">
-                Developer & Researcher
+                System Integration(SW&HW) | Robotics Engineer | Data-Driven Models Researcher
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                 I build thoughtful software and explore ideas at the intersection of AI and design.
